@@ -51,6 +51,9 @@ coverage.xml
 .ipynb_checkpoints
 .ipynb_checkpoints/
 
+# Generated tutorial artifacts
+docs/tutorials/rlssm_trace*.pkl
+
 # PEP 582; used by e.g. github.com/David-OConnor/pyflow
 __pypackages__/
 
